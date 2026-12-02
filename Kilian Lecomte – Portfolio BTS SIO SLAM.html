@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kilian Lecomte – Portfolio BTS SIO SLAM</title>
+<style>
+:root{--bg:#eef1f5;--panel:#fff;--ink:#141a26;--mute:#566074;--line:#d3d9e3;--acc:#2a52e8;--ok:#0b7f72;--todo:#9a5b00;--glow:rgba(42,82,232,.12);--glow2:rgba(11,127,114,.09);--shadow:0 1px 2px rgba(20,26,38,.05),0 14px 34px -14px rgba(20,26,38,.2);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f131a;--panel:#171d27;--ink:#e6eaf2;--mute:#97a1b5;--line:#2a3342;--acc:#8aa4ff;--ok:#4fd1bd;--todo:#e0a458;--glow:rgba(138,164,255,.14);--glow2:rgba(79,209,189,.08);--shadow:0 1px 2px rgba(0,0,0,.3),0 14px 34px -14px rgba(0,0,0,.6)}}
+:root[data-theme="dark"]{--bg:#0f131a;--panel:#171d27;--ink:#e6eaf2;--mute:#97a1b5;--line:#2a3342;--acc:#8aa4ff;--ok:#4fd1bd;--todo:#e0a458;--glow:rgba(138,164,255,.14);--glow2:rgba(79,209,189,.08);--shadow:0 1px 2px rgba(0,0,0,.3),0 14px 34px -14px rgba(0,0,0,.6)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.65 ui-sans-serif,"Segoe UI",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:14px clamp(16px,5vw,48px)}
+header b{margin-right:auto;font-size:18px;letter-spacing:-.01em}
+header a{color:var(--mute);text-decoration:none;font-size:15px;padding:6px 14px;border-radius:99px;transition:background .2s,color .2s}
+header a:hover,header a:focus-visible{color:var(--acc);background:var(--glow);outline:none}
+main{max-width:980px;margin:0 auto;padding:0 clamp(16px,5vw,32px)}
+section{padding:96px 0 8px}
+h1{font:800 clamp(44px,10vw,92px)/.98 ui-sans-serif,"Segoe UI",system-ui,sans-serif;letter-spacing:-.04em;margin:0}
+h2{font:750 clamp(28px,5vw,40px)/1.1 ui-sans-serif,"Segoe UI",sans-serif;letter-spacing:-.03em;margin:0 0 8px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--acc),var(--ok));margin-top:14px}
+h3{font-size:21px;margin:0 0 4px;letter-spacing:-.01em}
+.hero{padding-top:96px;padding-bottom:16px}
+.role{font-size:clamp(19px,3.4vw,25px);margin:18px 0 0;max-width:30ch;line-height:1.35}
+.rule{margin:34px 0 0;display:grid;grid-template-columns:repeat(3,auto);gap:0;align-items:stretch;max-width:640px;font-size:15px}
+.rule span{background:var(--panel);border:1px solid var(--line);padding:12px 16px;position:relative}
+.rule span+span{margin-left:22px}
+.rule span+span::before{content:"+";position:absolute;left:-18px;top:50%;translate:0 -50%;color:var(--acc);font-weight:700}
+.rule small{display:block;color:var(--mute);font-size:13px}
+.lead{color:var(--mute);max-width:62ch;margin:6px 0 28px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;box-shadow:var(--shadow);padding:30px clamp(18px,4vw,36px);margin:0 0 24px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px;padding:0;list-style:none}
+.tags li{font:600 13px ui-sans-serif,system-ui,sans-serif;background:var(--glow);border-radius:99px;padding:3px 13px;color:var(--acc)}
+dl{display:grid;grid-template-columns:minmax(120px,170px) 1fr;gap:16px 28px;margin:0}
+dt{font-weight:700;color:var(--acc);font-size:15px}
+dd{margin:0;color:var(--ink)}
+.todo{color:var(--todo);border-bottom:1px dashed var(--todo)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.two .card{margin:0}
+.table{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:15px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg);font-weight:700}
+tr:last-child td{border-bottom:0}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px}
+.tl li::before{content:"";position:absolute;left:-33px;top:9px;width:12px;height:12px;background:var(--acc);border-radius:50%;box-shadow:0 0 0 6px var(--glow)}
+.tl time{font-weight:700;color:var(--acc);font-size:15px}
+.tl h3{margin:2px 0 4px}
+.tl p{margin:0;max-width:66ch}
+.note{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:14px;box-shadow:var(--shadow);padding:24px 30px;margin:8px 0 0}
+.note ul{margin:8px 0 0;padding-left:20px}
+.src{font-size:15px;color:var(--mute);padding-left:20px}
+.src a,.note a,p a{color:var(--acc)}
+footer{max-width:980px;margin:72px auto 0;padding:26px clamp(16px,5vw,32px) 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(125deg,color-mix(in srgb,var(--acc) 16%,transparent),transparent 30%,color-mix(in srgb,var(--ok) 14%,transparent) 55%,transparent 75%,color-mix(in srgb,var(--acc) 16%,transparent));background-size:100% 100%}
+
+.hero>*{animation:up .7s both}.hero>:nth-child(2){animation-delay:.12s}.hero>:nth-child(3){animation-delay:.24s}
+@media(prefers-reduced-motion:reduce){.hero>*{animation:none}}
+@media(max-width:620px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}.rule{grid-template-columns:1fr;gap:20px}.rule span+span{margin-left:0}.rule span+span::before{left:50%;top:-19px;translate:-50% 0}}
+</style>
+</head>
+<body>
+<header>
+<b>Kilian Lecomte</b>
+<a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#veille">Veille Unity</a><a href="#competences">Compétences</a><a href="#contact">Contact</a>
+</header>
+<main>
+
+<section class="hero" id="profil">
+<h1>Kilian<br>Lecomte</h1>
+<p class="role">Étudiant en BTS SIO option SLAM au lycée Jean Rostand de Chantilly.</p>
+<p class="lead" style="margin-top:22px">Je me forme au développement d’applications : web, C# et moteur Unity. Sur cette page, chaque compétence annoncée renvoie à une réalisation et à une preuve.</p>
+</section>
+
+<section id="projets">
+<h2>Mes projets de programmation</h2>
+<p class="lead">Chaque projet suit la même fiche : besoin, rôle, outils, difficulté, solution, preuves et bilan.</p>
+
+<article class="card">
+<h3>Site vitrine du groupe G.Y.N</h3>
+<ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li><li>Thème sombre</li></ul>
+<dl>
+<dt>Besoin</dt><dd>Donner au groupe de musique G.Y.N une page d’accueil qui présente le groupe, ses membres, ses actualités, ses albums, ses dates de concert et ses réseaux sociaux.</dd>
+<dt>Mon rôle</dt><dd><span class="todo">À compléter : projet seul ou en groupe, et les parties que j’ai codées.</span></dd>
+<dt>Réalisation</dt><dd>Une page unique de six sections reliées par une navigation à ancres : Le groupe, Membres, News, Albums, Dates, Réseaux. Les membres sont présentés sous forme de cartes avec photo.</dd>
+<dt>Outils et technologies</dt><dd>HTML5 sémantique. CSS : variables, grid, <code>clip-path</code>, animations, thème sombre via <code>prefers-color-scheme</code>, respect de <code>prefers-reduced-motion</code>. JavaScript : <code>IntersectionObserver</code> pour l’apparition des sections, saisie progressive du texte d’en-tête, effet de lumière qui suit le pointeur. Polices Google Fonts.</dd>
+<dt>Difficulté</dt><dd><span class="todo">À compléter : un vrai problème rencontré (affichage mobile, images, animation…).</span></dd>
+<dt>Solution</dt><dd><span class="todo">À compléter : comment tu as cherché, testé puis corrigé.</span></dd>
+<dt>Compétences</dt><dd>Développer la présence en ligne d’une organisation ; concevoir une interface adaptée à tous les écrans ; programmer des interactions côté navigateur ; tenir compte de l’accessibilité (animations réduites, contrastes).</dd>
+<dt>Preuves</dt><dd>Code source <code>G.Y.N.html</code> et dossier d’images. <span class="todo">À ajouter : captures d’écran ordinateur et mobile, lien du dépôt Git ou de la page en ligne.</span></dd>
+<dt>Bilan</dt><dd><span class="todo">À compléter : ce que tu sais mieux faire après ce projet.</span></dd>
+</dl>
+</article>
+
+<article class="card" style="border-left-color:var(--ok)">
+<h3>Projet Unity</h3>
+<ul class="tags"><li>Unity</li><li>C#</li></ul>
+<p style="margin:0">Je n’ai trouvé aucun projet Unity dans mon Drive. <span class="todo">Ajoute ici ton projet (jeu, prototype, TP) avec la même fiche : besoin, rôle, outils, difficulté, solution, preuves, bilan.</span> Ma veille ci-dessous explique pourquoi cet outil compte pour la suite de ma formation.</p>
+</article>
+
+<h3 style="margin:34px 0 12px">Autres réalisations de formation (Bloc 1)</h3>
+<div class="two">
+<article class="card" style="border-left-color:var(--ok)">
+<h3>TD sur la charte informatique</h3>
+<p style="margin:6px 0 0">Analyse de cas pratiques de l’établissement : pour chaque situation, j’ai identifié l’article de la charte concerné et conclu s’il y avait une infraction (mot de passe confié, logiciel installé sans autorisation, usage privé du matériel).</p>
+</article>
+<article class="card" style="border-left-color:var(--ok)">
+<h3>Exposé : le fonctionnement d’une carte son</h3>
+<p style="margin:6px 0 0">Document de recherche expliquant la conversion d’un signal analogique en signal numérique (échantillonnage) et inversement, avec sources citées.</p>
+</article>
+</div>
+</section>
+
+<section id="veille">
+<h2>Veille informatique : Unity</h2>
+<p class="lead">Unity utilise C# et les jeux vidéo sont un domaine où le langage et le moteur évoluent vite. Ma veille suit les versions du moteur et ce qui change pour un développeur C#. Dernière mise à jour : 27 novembre 2026.</p>
+
+<ol class="tl">
+<li><time>Unity 6.3 LTS</time><h3>La version stable de référence</h3><p>Elle est supportée jusqu’en décembre 2027. Elle apporte la physique 2D basée sur Box2D v3, un pipeline audio scriptable, une nouvelle fenêtre Hierarchy, la prise en charge des lecteurs d’écran et Unity AI en bêta dans l’éditeur.</p></li>
+<li><time>15 juin 2026, Unity 6.5</time><h3>Le Built-In Render Pipeline est déprécié</h3><p>Les projets doivent passer à URP ou HDRP. La version ajoute aussi une API de cycle de vie de l’éditeur, des lumières et ombres 2D personnalisables, et prépare le passage à CoreCLR.</p></li>
+<li><time>1er septembre 2026, Unity 6.6</time><h3>Dernière version intermédiaire avant la 6.7 LTS</h3><p>Les nouveaux projets entrent en mode lecture rapide (Fast Enter Play Mode) : la scène est rechargée mais pas le domaine. Les champs <code>Dictionary</code> sont sérialisés nativement, et une fenêtre Build Analysis aide à comprendre le contenu d’un build.</p></li>
+<li><time>Novembre 2026, 6.7 LTS et Unity 7</time><h3>La prochaine LTS est en bêta</h3><p>Sur le forum officiel, Unity 6.7 Beta est annoncée le 19 novembre et une alpha publique de Unity 7.0 est ouverte. La 6.7 LTS sera la dernière version fondée sur Mono.</p></li>
+<li><time>Prochaine étape, Unity 6.8</time><h3>L’éditeur passe à CoreCLR</h3><p>Selon la feuille de route de juin 2026, Mono disparaît, avec .NET 10 et C# 14, et le rechargement de domaine disparaît.</p></li>
+</ol>
+
+<div class="note">
+<b>Ce que j’en retiens pour un développeur SLAM</b>
+<ul>
+<li>Mon code C# devra s’adapter à .NET moderne : éviter de dépendre du rechargement de domaine dans mes scripts.</li>
+<li>Pour un nouveau projet, choisir URP plutôt que le pipeline Built-In.</li>
+<li>Pour un projet de formation, préférer la 6.3 LTS (stable) et tester la 6.7 LTS quand elle sortira.</li>
+</ul>
+</div>
+
+<h3 style="margin:34px 0 8px">Méthode de veille</h3>
+<p style="margin:0 0 10px;max-width:66ch">Je planifie (objectif : suivre les versions Unity), je collecte dans des sources officielles, j’analyse la fiabilité et l’actualité, puis je diffuse sous forme de synthèse datée. <span class="todo">À compléter : ton outil d’agrégation (flux RSS, newsletter, alertes) et ta fréquence de consultation.</span></p>
+<p style="margin:0 0 6px"><b>Sources consultées</b></p>
+<ul class="src">
+<li><a href="https://docs.unity.com/en-us/engine/current/manual/whats-new/unity63">Documentation Unity : New in Unity 6.3 LTS</a></li>
+<li><a href="https://discussions.unity.com/t/unity-6-5-is-now-available/1723176">Unity Discussions : Unity 6.5 is now available</a></li>
+<li><a href="https://discussions.unity.com/t/unity-6-6-is-now-available/1735357">Unity Discussions : Unity 6.6 is now available</a></li>
+<li><a href="https://discussions.unity.com/t/coreclr-scripting-and-serialization-update-june-2026/1723299">Unity Discussions : CoreCLR, Scripting, and Serialization Update, juin 2026</a></li>
+<li><a href="https://gamedev.net/news/3972/">GameDev.net : Unity 6.5 Released (Built-In Render Pipeline déprécié)</a></li>
+</ul>
+</section>
+
+<section id="competences">
+<h2>Compétences et preuves</h2>
+<p class="lead">Une compétence ne se résume pas à une technologie : elle décrit une action que je sais réaliser.</p>
+<div class="table">
+<table>
+<thead><tr><th>Ce que je sais faire</th><th>Réalisation</th><th>Preuve</th></tr></thead>
+<tbody>
+<tr><td>Développer une page web adaptée à tous les écrans</td><td>Site vitrine G.Y.N</td><td>Code HTML/CSS, <span class="todo">captures à ajouter</span></td></tr>
+<tr><td>Programmer des interactions en JavaScript</td><td>Site vitrine G.Y.N</td><td>Script d’apparition des sections et de saisie progressive</td></tr>
+<tr><td>Analyser un règlement et l’appliquer à des cas concrets</td><td>TD charte informatique</td><td>Document de réponses avec articles cités</td></tr>
+<tr><td>Mettre en œuvre une stratégie de veille informationnelle</td><td>Veille Unity</td><td>Chronologie datée et liste de sources sur cette page</td></tr>
+<tr><td>Rechercher, structurer et sourcer une information technique</td><td>Exposé sur la carte son</td><td>Document avec sources citées</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="lead">Une question sur mes projets ou ma veille ? Écris-moi.</p>
+<p style="margin:0"><a href="mailto:kilianlecomte06@gmail.com">kilianlecomte06@gmail.com</a></p>
+</section>
+</main>
+<footer>© 2026 Kilian Lecomte. Portfolio BTS SIO option SLAM, lycée Jean Rostand, Chantilly.</footer>
+</body>
+</html>
